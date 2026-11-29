@@ -25,6 +25,8 @@
 - Made breakable candle hurtboxes more generous
 - Adjusted the hitbox of a variety of player weapons
 - Increased Book of Water super damage
+- Adjusted timestop and astral world durations in and out of boss fights
+- Adjusted despawn sequence on Salamander
 - Set Charlotte's spell charging speed to scale with the SPD stat
 - Reduced the spell charging speed increase from the Sorceress Crest
 - Excluded unaffordable spells from the starting pool
@@ -33,14 +35,19 @@
 - Set background wolf summons to despawn upon defeating Great Lycan
 - Set gold enemy kills to count for 5 instead of 1
 - Increased enemy kill ceiling for stat boosts
-- Increased Bone Pillar fire downtime variation
+- Adjusted Bone Pillar fire downtime variation
 - Reduced Lerajie downtime after landing from a jump
 - Delayed the Jack O Bones despawn time
+- Added midair hover checks to Dracula
 ### Bugfixes
-- Fixed a slight collision mismatch in MET_015
 - Fixed Treasure Hat display not showing when reloading the game
-- Fixed missing stone circle rocks when cast at the edge of the room
-- Detached Student Witch's dust effects from the broom
+- Fixed missing Stone Circle rocks when cast at the edge of the room
+- Fixed Bone Pillars occasionally spawning on top of you when reloading the game
+- Fixed Soma's jump sound effect occasionally playing twice
+- Fixed Slogra's firing animation while moving midair
+- Fixed Specter not despawning when the lantern fails to break
+- Fixed a recurring background shift in cathedral 13th street
+- Other minor fixes
 ### Optimization
 - Optimized performance of candle-lit rooms in Underground Labyrinth
 - Optimized lighting of the title screen scene
